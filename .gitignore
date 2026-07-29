@@ -1,0 +1,4 @@
+.env
+sandbox/
+TUTOR_HANDOFF.md
+__pycache__/
